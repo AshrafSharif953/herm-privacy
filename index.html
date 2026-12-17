@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HERM AI — سياسة الخصوصية · Privacy Policy</title>
+<meta name="description" content="Privacy policy for the HERM AI desktop app: no account, no telemetry, no data sent to the developer.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230E1729'/%3E%3Crect x='17' y='16' width='7' height='32' rx='3' fill='%23fff'/%3E%3Crect x='40' y='16' width='7' height='32' rx='3' fill='%23fff'/%3E%3Crect x='17' y='29' width='30' height='7' rx='3' fill='%23D8B45A'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #0d1117; --panel: #161b22; --line: #2a3240; --text: #e6edf3;
+    --muted: #8b949e; --gold: #d8b45a; --teal: #2fb6a3;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.75 system-ui, "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  }
+  .bar {
+    position: sticky; top: 0; z-index: 5; display: flex; gap: 14px;
+    align-items: center; justify-content: space-between;
+    padding: 12px 22px; background: rgba(13,17,23,.94);
+    border-bottom: 1px solid var(--line); backdrop-filter: blur(6px);
+  }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; letter-spacing: .2px; }
+  .mark {
+    width: 30px; height: 30px; border-radius: 8px; background: #0E1729;
+    display: grid; place-items: center; border: 1px solid var(--line);
+  }
+  .mark svg { display: block; }
+  nav a {
+    color: var(--muted); text-decoration: none; font-size: 14px;
+    border: 1px solid var(--line); border-radius: 999px; padding: 5px 12px; margin-inline-start: 6px;
+  }
+  nav a:hover { color: var(--text); border-color: #3d4757; }
+  .wrap { max-width: 780px; margin: 0 auto; padding: 40px 22px 90px; }
+  header.doc { border-bottom: 1px solid var(--line); padding-bottom: 22px; margin-bottom: 30px; }
+  h1 { font-size: 27px; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 38px 0 10px; color: var(--gold); }
+  h3 { font-size: 16.5px; margin: 24px 0 6px; }
+  p, li { color: var(--text); }
+  ul, ol { padding-inline-start: 24px; }
+  li { margin: 4px 0; }
+  .muted { color: var(--muted); font-size: 14px; }
+  .lede {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+    padding: 16px 20px; margin: 24px 0;
+  }
+  code {
+    background: #0b0f14; border: 1px solid var(--line); border-radius: 5px;
+    padding: 1px 5px; font-size: 13.5px;
+    /* Keep LTR runs such as %LOCALAPPDATA%\HERM\data from dragging the
+       Arabic sentence's punctuation to the wrong side of the line. */
+    direction: ltr; display: inline-block; unicode-bidi: isolate;
+  }
+  a { color: var(--gold); }
+  section[lang="en"] { direction: ltr; text-align: left; }
+  section[lang="ar"] { direction: rtl; text-align: right; }
+  .divider { border: 0; border-top: 1px solid var(--line); margin: 56px 0; }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+  @media (prefers-color-scheme: light) {
+    :root { --bg: #ffffff; --panel: #f5f6f8; --line: #dfe3e8; --text: #101418; --muted: #5b6673; --gold: #8a6a1f; }
+    .bar { background: rgba(255,255,255,.94); }
+    code { background: #f0f2f5; }
+  }
+  @media print {
+    .bar { display: none; } body { background: #fff; color: #000; }
+    :root { --bg:#fff; --text:#000; --muted:#444; --gold:#000; --line:#bbb; --panel:#f7f7f7; }
+  }
+</style>
+</head>
+<body>
+
+<div class="bar">
+  <div class="brand">
+    <span class="mark" aria-hidden="true">
+      <svg width="20" height="20" viewBox="0 0 64 64"><rect x="16" y="14" width="8" height="36" rx="4" fill="#fff"/><rect x="40" y="14" width="8" height="36" rx="4" fill="#fff"/><rect x="16" y="28" width="32" height="8" rx="4" fill="#D8B45A"/></svg>
+    </span>
+    HERM AI
+  </div>
+  <nav>
+    <a href="#ar">العربية</a>
+    <a href="#en">English</a>
+  </nav>
+</div>
+
+<div class="wrap">
+
+<!-- ============================ ARABIC ============================ -->
+<section id="ar" lang="ar">
+  <header class="doc">
+    <h1>سياسة الخصوصية — HERM AI</h1>
+    <p class="muted">آخر تحديث: ١٧ ديسمبر ٢٠٢٦ · الناشر: أشرف شريف · <a href="mailto:asherf6236@gmail.com">asherf6236@gmail.com</a></p>
+  </header>
+
+  <div class="lede">
+    <strong>باختصار.</strong> HERM AI بيشتغل على جهازك. مفيش حساب، مفيش تيليمتري، ومفيش تحليلات.
+    مفيش أي حاجة بتتبعت للمطوّر. ملفاتك بتفضل على جهازك إلا لو إنت بنفسك وجّهت التطبيق لحاجة على النت.
+  </div>
+
+  <h2>إيه اللي التطبيق بيوصله</h2>
+  <p><strong>الملفات اللي تختارها.</strong> التطبيق بيقرأ الملفات اللي جوه مجلد واحد بتحدده إنت (مساحة العمل)، وبيعمل تقارير ورسوم وملاحظات في نفس المجلد. أي مسار بره المجلد ده بيترفض.</p>
+  <p><strong>مجلد بياناته.</strong> الذاكرة وسجل التدقيق والقوالب المحفوظة والإضافات المثبتة بتتخزن في <code>%LOCALAPPDATA%\HERM\data</code> على ويندوز. إزالة التطبيق بتشيل التطبيق نفسه؛ مجلد البيانات بيفضل لحد ما تمسحه إنت، عشان ما تفقدش شغلك بالغلط.</p>
+  <p><strong>مواصفات جهازك الأساسية.</strong> عدد المعالجات والذاكرة ومساحة القرص وإصدار بايثون بتتقري عشان التطبيق يقرر أي نماذج محلية تنفع. بتتعرض جوه التطبيق ومش بتتبعت لأي مكان.</p>
+
+  <h2>إيه اللي التطبيق مش بيعمله</h2>
+  <ul>
+    <li>مش بيعمل حساب ولا بيطلبه.</li>
+    <li>مش بيجمع تحليلات ولا تقارير أعطال ولا إحصائيات استخدام.</li>
+    <li>مش بيتصل بأي سيرفر تابع للمطوّر. مفيش سيرفر بالاسم ده أصلاً.</li>
+    <li>مفيش إعلانات، ومفيش تنميط لسلوكك.</li>
+    <li>مش بيقرأ ملفات بره مساحة العمل اللي تختارها.</li>
+  </ul>
+
+  <h2>استخدام الشبكة بالتفصيل</h2>
+  <p>التطبيق بيشتغل من غير إنترنت. استخدام الشبكة بيحصل في الحالات دي بس:</p>
+  <ol>
+    <li><strong>نموذج محلي إنت مسطّبه.</strong> لو Ollama متسطّب على الجهاز، التطبيق بيكلمه على <code>127.0.0.1:11434</code>. الترافيك ده جوه جهازك. Ollama برنامج منفصل بشروط خصوصية خاصة بيه، وبيعمل تنزيل للنماذج من مستودعه لما إنت تطلب.</li>
+    <li><strong>سيرفر نموذج إنت ظابطه.</strong> المستخدم المتقدم يقدر يوجّه التطبيق لسيرفر متوافق مع OpenAI. لو السيرفر ده على جهاز تاني، نص طلبك والأجزاء اللي التطبيق بيقراها من ملفاتك بتروح له. ده اختيارك إنت وشروط السيرفر ده هي اللي بتنطبق.</li>
+    <li><strong>أداة جلب الصفحات، لو فعّلتها.</strong> التطبيق فيه أداة بتجيب صفحة ويب. مقفولة افتراضيًا، ولازم تتوهب لموظف معيّن، وكل استدعاء محتاج موافقتك. لما تشتغل، بتطلب العنوان اللي إنت حددته وبس.</li>
+    <li><strong>أوامر النظام، لو فعّلتها.</strong> التطبيق فيه أداة بتنفّذ أمر نظام. مقفولة افتراضيًا، وبتتفعّل لكل موظف لوحده، وكل استدعاء محتاج موافقتك. الأمر نفسه ممكن يستخدم الشبكة لو هو بيعمل كده.</li>
+  </ol>
+
+  <h2>إيه اللي بيتخزن وفين</h2>
+  <p>كل حاجة على جهازك، في مجلد بيانات التطبيق ومساحة العمل: سجل التدقيق، وذاكرة الشغل السابق عشان الاسترجاع يتحسن، وقوالب الفرق المحفوظة، والإضافات اللي بتثبتها، والتقارير والرسوم والملاحظات اللي اتعملت.</p>
+  <p>سجل التدقيق بيمسح التوكنات ومفاتيح الـAPI والأرقام الشبيهة بأرقام الكروت قبل ما يكتبها.</p>
+
+  <h2>تحكمك إنت</h2>
+  <ul>
+    <li><strong>إيقاف.</strong> زرار واحد بيوقف كل الموظفين قبل الخطوة الجاية.</li>
+    <li><strong>موافقة.</strong> تشغيل الكود وكتابة الملفات محتاج موافقتك، إلا لو فعّلت الموافقة التلقائية للجلسة.</li>
+    <li><strong>الصلاحيات.</strong> أدوات النظام والشبكة مقفولة لحد ما تمنحها لموظف.</li>
+    <li><strong>تصدير.</strong> سجل التدقيق بيتصدّر لملف تحتفظ بيه.</li>
+    <li><strong>حذف.</strong> امسح مساحة العمل أو <code>%LOCALAPPDATA%\HERM</code> والبيانات المقابلة بتروح. مفيش أي نسخة في مكان تاني.</li>
+  </ul>
+
+  <h2>كود خارجي إنت بتثبته</h2>
+  <p>الإضافات وحدات بايثون. الإضافة اللي بتثبتها بتشتغل بنفس صلاحيات التطبيق. ثبّت إضافات تثق فيها بس، زي أي برنامج تاني.</p>
+
+  <h2>الأطفال</h2>
+  <p>التطبيق أداة إنتاجية للاستخدام المهني العام، ومش موجّه للأطفال، ومش بيجمع معلومات منهم عن قصد.</p>
+
+  <h2>التغييرات</h2>
+  <p>لو السياسة اتغيرت، تاريخ آخر تحديث فوق بيتغير والنسخة الجديدة بتتنشر على نفس العنوان.</p>
+
+  <h2>التواصل</h2>
+  <p><a href="mailto:asherf6236@gmail.com">asherf6236@gmail.com</a></p>
+</section>
+
+<hr class="divider">
+
+<!-- ============================ ENGLISH ============================ -->
+<section id="en" lang="en">
+  <header class="doc">
+    <h1>Privacy Policy — HERM AI</h1>
+    <p class="muted">Last updated: 17 December 2026 · Published by Ashraf Sharif · <a href="mailto:asherf6236@gmail.com">asherf6236@gmail.com</a></p>
+  </header>
+
+  <div class="lede">
+    <strong>The short version.</strong> HERM AI runs on your computer. It has no account, no telemetry
+    and no analytics. Nothing is sent to the developer. Your files stay on your machine unless you
+    deliberately point the app at something remote.
+  </div>
+
+  <h2>What the app accesses</h2>
+  <p><strong>Files you choose.</strong> The app reads files inside one folder that you pick (the workspace) and writes reports, charts and notes into that same folder. It refuses to touch files outside it.</p>
+  <p><strong>Its own data folder.</strong> Memory, the audit log, saved templates and installed plugins are stored in <code>%LOCALAPPDATA%\HERM\data</code> on Windows. Uninstalling the app removes the app; the data folder stays until you delete it, so you do not lose your work by accident.</p>
+  <p><strong>Your machine's basic details.</strong> Processor count, RAM, disk space and Python version are read to decide which local models are worth offering. This is shown in the app and is never transmitted.</p>
+
+  <h2>What the app does not do</h2>
+  <ul>
+    <li>It does not create an account or ask for one.</li>
+    <li>It does not collect analytics, crash reports or usage statistics.</li>
+    <li>It does not contact any server operated by the developer. There is no such server.</li>
+    <li>It does not contain advertising, and it does not profile you.</li>
+    <li>It does not read files outside the workspace you choose.</li>
+  </ul>
+
+  <h2>Network use, in detail</h2>
+  <p>The app works offline. Network use happens only in these situations:</p>
+  <ol>
+    <li><strong>A local model you install yourself.</strong> If Ollama is installed on the machine, the app talks to it at <code>127.0.0.1:11434</code>. That traffic stays inside your computer. Ollama is separate software with its own privacy terms, and it downloads models from its own registry when you ask it to.</li>
+    <li><strong>A model server you configure.</strong> Advanced users can point the app at an OpenAI-compatible server instead. If that server is on another machine, the text of your request and the parts of your files the app reads are sent to it. That is your configuration and that server's privacy terms apply.</li>
+    <li><strong>The fetch tool, if you enable it.</strong> The app includes a tool that fetches a web page. It is off by default, it must be granted to a specific employee, and each call needs your approval. When it runs, it requests the address you gave it and nothing else.</li>
+    <li><strong>Shell commands, if you enable them.</strong> The app includes a tool that runs a shell command. It is off by default, granted per employee, and each call needs your approval. A command can use the network if the command itself does.</li>
+  </ol>
+
+  <h2>What is stored, and where</h2>
+  <p>Everything is stored on your computer, in the app's data folder and your workspace folder: the audit log of what the app did; memory of earlier work, so recall improves; saved team templates; plugins you install; and the reports, charts and notes it produced.</p>
+  <p>The audit log redacts tokens, API keys and card-like numbers before writing them.</p>
+
+  <h2>Your controls</h2>
+  <ul>
+    <li><strong>Stop.</strong> One button halts every employee before its next step.</li>
+    <li><strong>Approval.</strong> Code execution and file writes need your approval unless you switch on auto-approve for the session.</li>
+    <li><strong>Grants.</strong> Shell and network tools are off until you grant them to an employee.</li>
+    <li><strong>Export.</strong> The audit log can be exported to a file you keep.</li>
+    <li><strong>Delete.</strong> Delete the workspace folder or <code>%LOCALAPPDATA%\HERM</code> and the corresponding data is gone. Nothing is held anywhere else.</li>
+  </ul>
+
+  <h2>Third-party code you install</h2>
+  <p>Plugins are Python modules. A plugin you install runs with the same access the app has. Install only plugins you trust, the same way you would treat any program.</p>
+
+  <h2>Children</h2>
+  <p>The app is a productivity tool for general business use. It is not directed at children and does not knowingly collect information from them.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the date at the top changes and the new version is published at the same address.</p>
+
+  <h2>Contact</h2>
+  <p><a href="mailto:asherf6236@gmail.com">asherf6236@gmail.com</a></p>
+</section>
+
+<footer>
+  HERM AI · this page is the privacy policy for the Microsoft Store listing. No cookies, no scripts,
+  no fonts or assets loaded from anywhere else: it is one file.
+</footer>
+
+</div>
+</body>
+</html>
